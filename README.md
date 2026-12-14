@@ -50,6 +50,17 @@ Ping Pong Arena is a two-player game in which players control paddles to hit a m
 3. Build the project.
 4. Run the generated application.
 
+## 📸 Screenshots
+
+### Main Menu
+![Main Menu](screenshots/main-menu.png)
+
+### Gameplay
+![Gameplay](screenshots/gameplay.png)
+
+### Match History
+![Match History](screenshots/match-history.png)
+
 ## 👩‍💻 Developer
 
 **Student ID:** 01-134251-103
